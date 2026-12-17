@@ -1,0 +1,23 @@
+# Hanya proyek game dan aset Aseprite yang di-upload; file pribadi di root tidak ikut.
+/*
+!/.gitignore
+!/TheLastBell/
+!/aseprite/
+/aseprite/*.docx
+
+# Unity: folder yang dibuat ulang otomatis oleh Editor
+/TheLastBell/[Ll]ibrary/
+/TheLastBell/[Tt]emp/
+/TheLastBell/[Oo]bj/
+/TheLastBell/[Ll]ogs/
+/TheLastBell/[Uu]ser[Ss]ettings/
+/TheLastBell/[Bb]uild*/
+/TheLastBell/.vs/
+/TheLastBell/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.userprefs
+.DS_Store
+Thumbs.db

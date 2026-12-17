@@ -1,0 +1,10 @@
+{
+    "name": "TheLastBell",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.2D.Runtime",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": true
+}

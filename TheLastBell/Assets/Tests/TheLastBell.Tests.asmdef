@@ -1,0 +1,18 @@
+{
+    "name": "TheLastBell.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "TheLastBell",
+        "Unity.InputSystem",
+        "Unity.InputSystem.TestFramework",
+        "UnityEngine.UI"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}
