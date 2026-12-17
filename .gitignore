@@ -1,6 +1,7 @@
 # Hanya proyek game dan aset Aseprite yang di-upload; file pribadi di root tidak ikut.
 /*
 !/.gitignore
+!/README.md
 !/TheLastBell/
 !/aseprite/
 /aseprite/*.docx
